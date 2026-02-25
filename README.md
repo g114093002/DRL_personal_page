@@ -3,6 +3,8 @@
 This document provides a concise summary of the personal single-page website developed for **Yun Yao Zheng**.
 
 ## 🚀 Project Overview
+![Website Preview](page.png)
+
 A high-end, responsive personal landing page featuring a modern aesthetic and real-time functionality.
 
 ## ✨ Key Features
